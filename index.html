@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SABBIR KHAN BD official</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #000;
+            padding-bottom: 70px;
+        }
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo-container img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            object-fit: cover;
+        }
+        .logo-container h1 {
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .login-btn-top {
+            background-color: #fff;
+            color: #000;
+            border: none;
+            padding: 6px 12px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+        .bio-section {
+            background-color: #fff;
+            padding: 25px 20px;
+            text-align: center;
+            border-bottom: 2px solid #000;
+            margin-bottom: 20px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 15px;
+            padding: 0 15px;
+        }
+        .product-card {
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 10px;
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .order-btn {
+            background-color: #000;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .contact-info {
+            background-color: #fff;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: center;
+            border-top: 2px solid #000;
+        }
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #000;
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 0;
+            border-top: 2px solid #fff;
+            z-index: 100;
+        }
+        .bottom-nav div {
+            color: #fff;
+            text-align: center;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .modal {
+            display: none; 
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+        .modal-content {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 350px;
+            text-align: center;
+        }
+        .modal-content input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #000;
+        }
+        .tab-content { display: none; padding: 20px; }
+        .active-tab { display: block; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="IMG_20260501_182328.jpg" alt="Logo">
+            <h1>Sabbir Khan BD</h1>
+        </div>
+        <button class="login-btn-top" onclick="openLogin()">লগইন</button>
+    </header>
+
+    <div id="home-tab" class="tab-content active-tab">
+        <div class="bio-section">
+            <h2>SABBIR KHAN BD official-এ স্বাগতম!</h2>
+            <p>আমরা রুচিশীল ও ট্রেন্ডি পোশাকের এক বিশ্বস্ত প্রতিষ্ঠান। আমাদের কাছে পাচ্ছেন প্রিমিয়াম কোয়ালিটির পাঞ্জাবি, স্টাইলিশ টি-শার্ট, প্যান্টসহ সব ধরনের আধুনিক পোশাক।</p>
+        </div>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1596755094514-f87e32f85e2c?w=300" alt="Panjabi">
+                <h3>পাঞ্জাবি কালেকশন</h3>
+                <p>৳ ১,২০০</p>
+                <button class="order-btn" onclick="alert('অর্ডার রিকোয়েস্ট পাঠানো হয়েছে')">অর্ডার করুন</button>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300" alt="T-Shirt">
+                <h3>টি-শার্ট</h3>
+                <p>৳ ৩৫০</p>
+                <button class="order-btn" onclick="alert('অর্ডার রিকোয়েস্ট পাঠানো হয়েছে')">অর্ডার করুন</button>
+            </div>
+        </div>
+        <div class="contact-info">
+            <p>ঠিকানা: ঢাকা কামরাঙ্গীরচর ১২১১</p>
+            <p>ফোন: ০১৩১০৩৪১০৮৭</p>
+            <p>ফেসবুক: <a href="https://www.facebook.com/share/18y4Cbyjg2/" target="_blank">SABBIR KHAN BD official</a></p>
+        </div>
+    </div>
+
+    <div class="bottom-nav">
+        <div onclick="location.reload()">🏠<br>হোম</div>
+        <div>🛒<br>অর্ডারস</div>
+        <div>👤<br>প্রোফাইল</div>
+    </div>
+
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <h2>লগইন</h2>
+            <input type="email" placeholder="ইমেইল">
+            <input type="password" placeholder="পাসওয়ার্ড">
+            <button class="order-btn" onclick="closeLogin()">লগইন</button>
+        </div>
+    </div>
+
+    <script>
+        function openLogin() { document.getElementById('loginModal').style.display = 'flex'; }
+        function closeLogin() { document.getElementById('loginModal').style.display = 'none'; }
+    </script>
+</body>
+</html>
